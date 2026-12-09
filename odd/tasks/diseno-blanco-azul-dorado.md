@@ -20,3 +20,7 @@
 
 ## Verificación
 RED observado: 4/4 fallan con `npm test`. GREEN: 4/4 pasan y `vite build` compila. Capturas de página completa a 390 y 1440 px, antes y después.
+
+## Log
+- L2 (2026-12-09): borrador en https://diseno-blanco-azul-dorado--esteticagirardi.netlify.app, revisado en celular.
+- L3 (2026-12-09): OK del usuario ("sí, publícala en producción"). Fast-forward de `main` a 6727a6d y push; deploy de producción `ready`. esteticagirardi.com sirve theme-color #ffffff y la captura de escritorio muestra el diseño nuevo. Rama `diseno-blanco-azul-dorado` borrada.
