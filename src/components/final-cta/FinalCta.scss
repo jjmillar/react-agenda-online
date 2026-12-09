@@ -1,9 +1,16 @@
 .final-cta {
-  background: linear-gradient(
-    160deg,
-    var(--surface-alt),
-    var(--bg) 60%
-  );
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+/* Rombo dorado sobre el cierre, centrado */
+.final-cta__inner::before {
+  content: "";
+  display: block;
+  width: 88px;
+  height: 10px;
+  margin: 0 auto var(--space-5);
+  background: var(--ornament) no-repeat center;
 }
 
 .final-cta__inner {

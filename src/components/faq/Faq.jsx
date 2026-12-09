@@ -44,7 +44,6 @@ const Faq = () => (
   <section className="section faq" id="preguntas">
     <div className="container">
       <div className="section__head reveal">
-        <span className="section__eyebrow">Preguntas frecuentes</span>
         <h2>Lo que suelen preguntarnos antes de reservar</h2>
       </div>
 

@@ -12,7 +12,6 @@ const Cities = () => (
   <section className="section section--alt cities" id="ciudades">
     <div className="container">
       <div className="section__head reveal">
-        <span className="section__eyebrow">Dónde estamos</span>
         <h2>Ciudades que visitamos en el norte de Chile</h2>
         <p className="section__lead">
           Las fechas de cada gira se anuncian en Instagram y en la agenda online.

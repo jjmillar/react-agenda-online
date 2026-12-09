@@ -4,34 +4,6 @@
   isolation: isolate;
 }
 
-/* Fondo decorativo: degradado suave (azules del logo) con deriva lenta */
-.hero__bg {
-  position: absolute;
-  inset: -20% -10% auto -10%;
-  height: 140%;
-  z-index: -1;
-  background: radial-gradient(
-      50% 50% at 80% 12%,
-      rgba(65, 171, 226, 0.28),
-      transparent 70%
-    ),
-    radial-gradient(
-      45% 45% at 10% 90%,
-      rgba(107, 140, 196, 0.2),
-      transparent 70%
-    ),
-    linear-gradient(180deg, var(--surface-alt), var(--bg));
-  animation: hero-drift 22s ease-in-out infinite alternate;
-}
-
-@keyframes hero-drift {
-  from {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  to {
-    transform: translate3d(0, -2%, 0) scale(1.05);
-  }
-}
 
 .hero__inner {
   display: grid;
@@ -43,17 +15,18 @@
     clamp(var(--space-8), 7vw, var(--space-9));
 }
 
-.hero__eyebrow {
-  font-size: var(--fs-small);
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--primary);
-  margin-bottom: var(--space-3);
-}
 
 .hero__title {
   max-width: 20ch;
+}
+/* Filete dorado con rombo bajo el titular */
+.hero__title::after {
+  content: "";
+  display: block;
+  width: 88px;
+  height: 10px;
+  margin-top: var(--space-5);
+  background: var(--ornament) no-repeat left center;
 }
 
 .hero__lead {
@@ -89,11 +62,20 @@
 .hero__trust svg {
   flex-shrink: 0;
   margin-top: 2px;
-  color: var(--primary);
+  color: var(--gold);
 }
 
 .hero__media {
   position: relative;
+}
+/* Marco dorado fino dentro de la foto, como el de la giftcard de la agenda */
+.hero__media::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(216, 196, 155, 0.85);
+  border-radius: calc(var(--radius-lg) - 10px);
+  pointer-events: none;
 }
 .hero__media img {
   width: 100%;
@@ -123,6 +105,10 @@
   .hero__title,
   .hero__lead {
     max-width: 28ch;
+  }
+  .hero__title::after {
+    margin-inline: auto;
+    background-position: center;
   }
   .hero__cta {
     display: flex;

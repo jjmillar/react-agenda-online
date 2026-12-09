@@ -181,7 +181,6 @@ const InstagramCarousel = () => {
       <div className="container">
         <div className="section__head instagram__head reveal">
           <div>
-            <span className="section__eyebrow">Instagram</span>
             <h2>Síguenos en {INSTAGRAM_HANDLE}</h2>
             <p className="section__lead">
               Calendario de giras, novedades y resultados del día a día de la

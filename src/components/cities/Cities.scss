@@ -4,7 +4,7 @@
   padding: 0;
   display: grid;
   grid-template-columns: 1fr;
-  gap: var(--space-5);
+  column-gap: var(--space-7);
 }
 
 @media (min-width: 600px) {
@@ -18,30 +18,27 @@
   }
 }
 
+/* Cada ciudad es un renglón con filete fino arriba; el pin va en dorado. */
 .city-card {
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
-  padding: var(--space-6);
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
-  transition: transform var(--transition), box-shadow var(--transition);
-}
-.city-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--border);
 }
 
 .city-card__name {
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  font-size: 1.15rem;
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 600;
+  line-height: 1.15;
 }
 .city-card__name svg {
-  color: var(--primary);
+  flex: none;
+  color: var(--gold);
 }
 
 .city-card__address {
@@ -79,13 +76,6 @@
 
 @media (max-width: 560px) {
   .city-card {
-    padding: var(--space-5);
-    text-align: center;
-  }
-  .city-card__name {
-    justify-content: center;
-  }
-  .city-card__links {
-    align-items: center;
+    padding-block: var(--space-5);
   }
 }

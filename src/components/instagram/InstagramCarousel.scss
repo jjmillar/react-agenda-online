@@ -1,9 +1,15 @@
-.instagram__head {
+.section__head.instagram__head {
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-end;
   justify-content: space-between;
   gap: var(--space-5);
   max-width: none;
+}
+/* El filete dorado baja a su propia línea, bajo el título y el botón */
+.section__head.instagram__head::after {
+  flex-basis: 100%;
+  margin-top: 0;
 }
 
 .instagram__follow {
@@ -14,7 +20,7 @@
   min-height: 44px;
   padding: 10px 20px;
   border-radius: var(--radius-pill);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   color: var(--text);
   font-weight: 600;
   text-decoration: none;
@@ -129,7 +135,7 @@
   width: 48px;
   height: 48px;
   border-radius: var(--radius-pill);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   background-color: var(--surface);
   color: var(--text);
   cursor: pointer;
@@ -150,7 +156,7 @@
 }
 
 @media (max-width: 640px) {
-  .instagram__head {
+  .section__head.instagram__head {
     flex-direction: column;
     align-items: center;
     text-align: center;

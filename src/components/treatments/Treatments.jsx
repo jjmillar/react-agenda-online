@@ -11,7 +11,6 @@ const Treatments = () => (
   <section className="section treatments" id="tratamientos">
     <div className="container">
       <div className="section__head reveal">
-        <span className="section__eyebrow">Tratamientos</span>
         <h2>Un menú de medicina estética centrado en resultados naturales</h2>
         <p className="section__lead">
           Inyectables, bioestimulación y tecnología para la piel. Cada
@@ -27,8 +26,8 @@ const Treatments = () => (
             style={{ "--reveal-delay": `${Math.min(i, 5) * 60}ms` }}
           >
             <div className="treatment-card__body">
-              <p className="treatment-card__tag">{t.tagline}</p>
               <h3 className="treatment-card__name">{t.name}</h3>
+              <p className="treatment-card__tag">{t.tagline}</p>
               <p className="treatment-card__desc">{t.description}</p>
             </div>
 

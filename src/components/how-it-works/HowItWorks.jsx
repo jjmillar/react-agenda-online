@@ -27,7 +27,6 @@ const HowItWorks = () => (
   <section className="section how" id="como-funciona">
     <div className="container">
       <div className="section__head reveal">
-        <span className="section__eyebrow">Cómo funciona</span>
         <h2>De la reserva al seguimiento, sin sorpresas</h2>
       </div>
 

@@ -15,10 +15,8 @@ const TRUST = [
 
 const Hero = () => (
   <section className="hero" id="inicio">
-    <div className="hero__bg" aria-hidden="true" />
     <div className="hero__inner container">
       <div className="hero__content">
-        <p className="hero__eyebrow">Medicina estética · Norte de Chile</p>
         <h1 className="hero__title">
           Tu piel, más luminosa y natural, a tu ritmo
         </h1>

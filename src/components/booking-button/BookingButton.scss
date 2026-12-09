@@ -30,18 +30,19 @@
 .booking-btn--solid {
   background-color: var(--primary);
   color: #fff;
-  box-shadow: var(--shadow-sm);
+  /* Aro dorado fino: el adorno del botón principal, como en la agenda */
+  box-shadow: var(--shadow-sm), inset 0 0 0 1.5px var(--gold-line);
 }
 .booking-btn--solid:hover {
   background-color: var(--primary-hover);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-md), inset 0 0 0 1.5px var(--gold-line);
 }
 
 /* Variante fantasma — dentro de las tarjetas de tratamiento */
 .booking-btn--ghost {
   background-color: transparent;
   color: var(--primary);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
 }
 .booking-btn--ghost:hover {
   background-color: var(--surface-alt);

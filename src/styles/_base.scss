@@ -14,6 +14,11 @@ html {
   scroll-padding-top: calc(var(--header-h) + var(--space-4));
 }
 
+::selection {
+  background: rgba(216, 196, 155, 0.45);
+  color: var(--text);
+}
+
 body {
   margin: 0;
   background-color: var(--bg);
@@ -35,7 +40,10 @@ h4 {
 h1,
 h2 {
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 600;
+  /* Cormorant trae cifras de estilo antiguo: en títulos van alineadas */
+  font-variant-numeric: lining-nums;
+  text-wrap: balance;
   letter-spacing: var(--tracking-display);
   line-height: var(--lh-heading);
   color: var(--text);
@@ -87,7 +95,7 @@ button {
   height: 10px;
 }
 ::-webkit-scrollbar-thumb {
-  background: var(--border);
+  background: var(--border-strong);
   border-radius: var(--radius-pill);
 }
 
@@ -110,12 +118,24 @@ button {
 }
 
 .section--alt {
-  background-color: var(--surface-alt);
+  /* Papel blanco en todas las secciones: se separan con un filete fino */
+  border-top: 1px solid var(--border);
 }
 
 .section__head {
   max-width: var(--measure);
   margin-bottom: var(--space-7);
+}
+
+/* Filete dorado con rombo bajo cada título de sección: adorno, nunca texto */
+.section__head::after {
+  content: "";
+  display: block;
+  order: 9;
+  width: 88px;
+  height: 10px;
+  margin-top: var(--space-5);
+  background: var(--ornament) no-repeat left center;
 }
 
 /* En móvil, los encabezados y párrafos sueltos de sección van centrados
@@ -129,20 +149,15 @@ button {
     margin-bottom: var(--space-6);
     text-align: center;
   }
+  .section__head::after {
+    margin-inline: auto;
+    background-position: center;
+  }
   .section__lead {
     margin-inline: auto;
   }
 }
 
-.section__eyebrow {
-  display: inline-block;
-  margin-bottom: var(--space-3);
-  font-size: var(--fs-small);
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--primary);
-}
 
 .section__lead {
   margin-top: var(--space-3);
